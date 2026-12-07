@@ -33,3 +33,9 @@ paper/naskah_presentasi_konsultasi.*
 
 # Data kontak pribadi untuk naskah (tidak dipublikasikan)
 paper/contact_email.txt
+
+# Paket pengumpulan e-learning (lokal)
+submit/
+
+# Slide presentasi (berisi foto wajah)
+paper/presentasi/
