@@ -417,8 +417,8 @@ table(["No.", "Masukan dosen", "Tindak lanjut"], [
     ["3", "Training campuran internal (Figshare) : eksternal (Roboflow) ≈ 20 : 80",
      "Eksperimen 4 kelas, 5-fold, empat komposisi data latih (7.3)."],
     ["4", "Naskah: DOI Zenodo, figure & tabel terpisah, legend singkat, sitasi paper UMN",
-     "Paket submit PeerJ dipisah, legend ditulis ulang, 5 paper penulis UMN disitasi, metadata Zenodo "
-     "disiapkan (7.4)."],
+     "Paket submit PeerJ dipisah, legend ditulis ulang, 5 paper penulis UMN disitasi, kode di GitHub + "
+     "DOI Zenodo 10.5281/zenodo.24940154 (7.4)."],
 ], widths=[0.45, 2.6, 3.95])
 
 h2("7.1 Uji bias cahaya")
@@ -529,9 +529,10 @@ bullets([
     "fine-tuning CNN; Shabrina et al. (2021) — deteksi wajah + CNN; Aditiya, Overbeek & Pomalingo (2025) — "
     "saliency map (XAI); Sirapanji & Hansun (2014) — sistem pakar masalah kulit wajah; Ghani, Rusli & Iswari "
     "(2019) — face tracking berbasis raut wajah.",
-    "**DOI Zenodo**: metadata `.zenodo.json`, `CITATION.cff`, `LICENSE` (MIT) dan `.gitignore` sudah disiapkan. "
-    "Langkah berikutnya: buat repo GitHub, hubungkan ke Zenodo, buat release → DOI otomatis (perlu izin/akun "
-    "kelompok).",
+    "**DOI Zenodo**: kode dan hasil dipublikasikan di GitHub (https://github.com/OsvaldoUrian/DeiSkin, MIT) dan "
+    "diarsipkan di Zenodo, DOI 10.5281/zenodo.24940154 (v1.0.0; DOI semua versi 10.5281/zenodo.24940153). "
+    "Dataset, bobot model dan gambar pihak ketiga tidak diunggah. "
+    "Sudah dicantumkan di bagian Code and data availability dan daftar pustaka naskah.",
     "**Bagian baru**: Lighting-bias test dan Mixed-source training di Methods, Results dan Discussion; diskusi "
     "protokol akuisisi foto.",
 ])
@@ -572,7 +573,6 @@ bullets([
     "Data dataset Figshare (nama penulis, lisensi, DOI) dan izin gambar ber-watermark untuk Figure 6.",
     "Apakah bagian Highlights dipertahankan (bukan bagian standar PeerJ) dan apakah naskah perlu disubmit ke "
     "PeerJ sekarang atau cukup untuk tugas kelas.",
-    "Publikasi kode: repositori GitHub + DOI Zenodo (wajib untuk PeerJ).",
     "Konfirmasi nama produk DeiSkin atau alternatif lain.",
     "Apakah eksperimen analisis per area dan fine-tuning (Section 6) dimasukkan ke naskah, dan apakah prototipe "
     "aplikasi perlu dibahas di paper atau cukup sebagai demo kelas.",

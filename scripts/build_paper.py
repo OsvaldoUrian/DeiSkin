@@ -530,9 +530,10 @@ P("Experiments ran on Kaggle Notebooks (Linux 6.18, glibc 2.39) on a single NVID
 
 H("Code and data availability", 2)
 P("The code (data audit, fold construction, models, training, evaluation and the notebook used for all "
-  "experiments), the fold assignment (folds.csv) and all per-run outputs are available at "
-  "[[PENDING: GitHub repository and Zenodo DOI]]. The original images are available from Figshare "
-  "(Figshare, 2025).")
+  "experiments), the fold assignments (folds.csv, folds_mix.csv) and all per-run outputs are available on "
+  "GitHub (https://github.com/OsvaldoUrian/DeiSkin) and archived on Zenodo (Kurniawan et al., 2026; "
+  "DOI: 10.5281/zenodo.24940154). The original images are available from Figshare (Figshare, 2025) and Roboflow "
+  "Universe (Skin types2, CC BY 4.0) and are not redistributed.")
 
 # =====================================================================
 # RESULTS
@@ -853,6 +854,8 @@ entries = [
     ref_doi("10.52202/079017-3602", "proc", "Advances in Neural Information Processing Systems 37"),
     ref_doi("10.3390/app162311866"),
     ref_doi("10.3389/fdgth.2026.1812761"),
+    "Kurniawan OU, Lie NA, Dery AAS, Chandra RS, Timothy F. 2026. DeiSkin: leakage-controlled skin type "
+    "classification with DeiT-Tiny (code and results), version 1.0.0. *Zenodo* DOI: 10.5281/zenodo.24940154.",
     "Loshchilov I, Hutter F. 2019. Decoupled weight decay regularization. In: *International Conference on "
     "Learning Representations (ICLR)*.",
     ref_doi("10.1007/BF02295996"),

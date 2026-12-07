@@ -3,6 +3,9 @@ message: "If you use this code, please cite it as below."
 title: "DeiSkin: leakage-controlled skin type classification with DeiT-Tiny (code and results)"
 type: software
 version: 1.0.0
+doi: 10.5281/zenodo.24940153
+date-released: 2026-12-07
+repository-code: "https://github.com/OsvaldoUrian/DeiSkin"
 license: MIT
 authors:
   - family-names: Kurniawan
