@@ -1,0 +1,91 @@
+{
+  "n_train_crops": 4758,
+  "n_val_crops": 543,
+  "n_test_images_detected": 250,
+  "best_epoch": 2,
+  "train_minutes": 19.1,
+  "crop_accuracy": 0.332,
+  "image_level": {
+    "accuracy": 0.304,
+    "macro_f1": 0.207,
+    "pred_sensitive": 0.0,
+    "recall": {
+      "Combination": 0.061,
+      "Dry": 0.0,
+      "Normal": 0.5,
+      "Oily": 0.41
+    },
+    "confusion": [
+      [
+        2,
+        0,
+        16,
+        15,
+        0
+      ],
+      [
+        3,
+        0,
+        26,
+        25,
+        0
+      ],
+      [
+        10,
+        0,
+        40,
+        30,
+        0
+      ],
+      [
+        6,
+        0,
+        43,
+        34,
+        0
+      ]
+    ]
+  },
+  "majority_baseline": 0.332,
+  "before_finetune": {
+    "accuracy": 0.32,
+    "macro_f1": 0.1324,
+    "pred_sensitive": 0.004,
+    "recall": {
+      "Combination": 0.0,
+      "Dry": 0.0,
+      "Normal": 0.025,
+      "Oily": 0.94
+    },
+    "confusion": [
+      [
+        0,
+        0,
+        0,
+        32,
+        1
+      ],
+      [
+        1,
+        0,
+        2,
+        51,
+        0
+      ],
+      [
+        0,
+        0,
+        2,
+        78,
+        0
+      ],
+      [
+        0,
+        0,
+        5,
+        78,
+        0
+      ]
+    ]
+  }
+}

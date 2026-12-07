@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DeiSkin — Prototipe Klasifikasi Jenis Kulit</title>
+<style>
+  :root{--navy:#17365D;--blue:#1F4E79;--teal:#0F6658;--ink:#1d2430;--muted:#5b6575;--line:#dfe4ea;--bg:#f6f7f9;
+        --Combination:#E67E22;--Dry:#C0392B;--Normal:#27AE60;--Oily:#2980B9;--Sensitive:#8E44AD}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--bg)}
+  header{background:var(--navy);color:#fff;padding:22px 24px}
+  header .wrap{max-width:1040px;margin:0 auto;display:flex;align-items:baseline;gap:16px;flex-wrap:wrap}
+  header h1{margin:0;font-size:26px;letter-spacing:.5px}
+  header p{margin:0;opacity:.85;font-size:14px}
+  .badge{margin-left:auto;font-size:12px;border:1px solid rgba(255,255,255,.5);border-radius:4px;padding:3px 8px}
+  main{max-width:1040px;margin:0 auto;padding:22px 24px 40px}
+  .tabs{display:flex;gap:6px;border-bottom:2px solid var(--line)}
+  .tab{border:0;background:none;padding:10px 14px;font-size:14px;color:var(--muted);cursor:pointer;border-bottom:3px solid transparent;margin-bottom:-2px}
+  .tab.active{color:var(--navy);border-bottom-color:var(--navy);font-weight:600}
+  .panel{display:none;background:#fff;border:1px solid var(--line);border-top:0;padding:20px;border-radius:0 0 8px 8px}
+  .panel.active{display:block}
+  .tips{font-size:13px;color:var(--muted);margin:0 0 16px;line-height:1.5}
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .drop{border:2px dashed var(--line);border-radius:8px;padding:10px;text-align:center;cursor:pointer;min-height:220px;
+        display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;background:#fafbfc}
+  .drop:hover{border-color:var(--blue)}
+  .drop b{font-size:14px}
+  .drop span{font-size:12px;color:var(--muted)}
+  .drop img{max-width:100%;max-height:170px;border-radius:6px}
+  .drop input{display:none}
+  .single{min-height:300px}
+  .single img{max-height:280px}
+  .actions{margin-top:16px;display:flex;gap:10px;align-items:center}
+  button.primary{background:var(--teal);color:#fff;border:0;border-radius:6px;padding:10px 18px;font-size:14px;cursor:pointer}
+  button.primary:disabled{opacity:.5;cursor:default}
+  button.ghost{background:#fff;border:1px solid var(--line);border-radius:6px;padding:10px 14px;font-size:14px;cursor:pointer}
+  .status{font-size:13px;color:var(--muted)}
+  .error{color:#b03a2e;font-size:14px;margin-top:10px}
+  video,canvas{max-width:100%;border-radius:8px;background:#000}
+  #result{margin-top:26px;display:none}
+  .verdict{display:flex;align-items:center;gap:16px;background:#fff;border:1px solid var(--line);border-left:6px solid var(--navy);
+           border-radius:8px;padding:16px 20px}
+  .verdict .lbl{font-size:13px;color:var(--muted)}
+  .verdict .val{font-size:28px;font-weight:700}
+  .verdict .why{font-size:13px;color:var(--muted)}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:12px}
+  .card img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:6px}
+  .card h3{margin:10px 0 2px;font-size:15px}
+  .card .pred{font-size:14px;font-weight:600}
+  .bar{display:flex;align-items:center;gap:8px;font-size:12px;margin-top:5px}
+  .bar .n{width:84px;color:var(--muted)}
+  .bar .t{display:block;flex:1;height:8px;background:#eef1f4;border-radius:4px;overflow:hidden}
+  .bar .f{display:block;height:100%}
+  .bar .v{width:38px;text-align:right;color:var(--muted)}
+  #annotated{margin-top:14px;max-width:100%;border-radius:8px;display:none}
+  footer{max-width:1040px;margin:0 auto;padding:0 24px 30px;font-size:12px;color:var(--muted);line-height:1.6}
+  @media (max-width:760px){.grid3,.cards{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <h1>DeiSkin</h1>
+  <p>Klasifikasi jenis kulit per area — dahi, pipi kiri, pipi kanan</p>
+  <span class="badge">Prototipe riset — bukan alat diagnosis</span>
+</div></header>
+
+<main>
+  <div class="tabs">
+    <button class="tab active" data-tab="p-regions">3 foto close-up (disarankan)</button>
+    <button class="tab" data-tab="p-face">1 foto wajah</button>
+    <button class="tab" data-tab="p-cam">Kamera</button>
+  </div>
+
+  <section class="panel active" id="p-regions">
+    <p class="tips">Foto tiap area dari jarak ±10–15 cm, cahaya terang dan merata, tanpa makeup, kamera fokus pada kulit.
+      Foto close-up paling mirip dengan data latih DeiSkin. Bagian tengah foto dipotong persegi lalu diperkecil ke 224×224 px.</p>
+    <div class="grid3">
+      <label class="drop" data-field="dahi"><b>Dahi</b><span>klik untuk memilih foto</span><input type="file" accept="image/*"></label>
+      <label class="drop" data-field="pipi_kiri"><b>Pipi kiri</b><span>klik untuk memilih foto</span><input type="file" accept="image/*"></label>
+      <label class="drop" data-field="pipi_kanan"><b>Pipi kanan</b><span>klik untuk memilih foto</span><input type="file" accept="image/*"></label>
+    </div>
+    <div class="actions"><button class="primary" id="btn-regions" disabled>Analisis</button>
+      <button class="ghost" id="btn-sample">Coba contoh (kulit kering)</button><span class="status" id="st-regions"></span></div>
+    <div class="error" id="er-regions"></div>
+  </section>
+
+  <section class="panel" id="p-face">
+    <p class="tips">Wajah menghadap kamera, terang, tanpa kacamata atau rambut menutupi dahi. Gunakan resolusi kamera tertinggi:
+      area dahi dan pipi dipotong otomatis dari foto ini, jadi makin tajam fotonya makin baik.</p>
+    <label class="drop single" data-field="image"><b>Foto wajah</b><span>klik untuk memilih foto</span><input type="file" accept="image/*"></label>
+    <div class="actions"><button class="primary" id="btn-face" disabled>Analisis</button><span class="status" id="st-face"></span></div>
+    <div class="error" id="er-face"></div>
+  </section>
+
+  <section class="panel" id="p-cam">
+    <p class="tips">Arahkan kamera ke wajah, lalu tekan <b>Ambil &amp; analisis</b>. Gambar diproses di komputer ini dan tidak disimpan.</p>
+    <video id="video" autoplay playsinline width="640" height="480"></video>
+    <canvas id="canvas" style="display:none"></canvas>
+    <div class="actions">
+      <button class="ghost" id="btn-cam-start">Nyalakan kamera</button>
+      <button class="primary" id="btn-cam" disabled>Ambil &amp; analisis</button>
+      <span class="status" id="st-cam"></span>
+    </div>
+    <div class="error" id="er-cam"></div>
+  </section>
+
+  <section id="result">
+    <div class="verdict">
+      <div><div class="lbl">Kesimpulan jenis kulit</div><div class="val" id="v-label">—</div><div class="why" id="v-why"></div></div>
+    </div>
+    <div class="cards" id="cards"></div>
+    <img id="annotated" alt="Wajah dengan area yang dianalisis">
+  </section>
+</main>
+
+<footer>
+  DeiSkin memakai DeiT-Tiny dengan patch embedding linear (ensemble 5 model fold) yang dilatih pada 1.158 citra close-up kulit
+  dari dataset publik. Akurasi internal (5-fold cross-validation tanpa data leakage): 98,9%. Pada foto dari sumber lain,
+  akurasinya belum terbukti, jadi hasil ini hanya untuk demonstrasi riset.
+  Aturan kesimpulan: <i>Combination</i> bila dahi Oily dan kedua pipi Normal/Dry; selain itu suara terbanyak dari 3 area.
+</footer>
+
+<script>
+const CLASSES = ["Combination","Dry","Normal","Oily","Sensitive"];
+const files = {};
+document.querySelectorAll(".tab").forEach(t => t.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === t));
+  document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === t.dataset.tab));
+});
+document.querySelectorAll(".drop").forEach(d => {
+  const input = d.querySelector("input");
+  input.onchange = () => {
+    const f = input.files[0]; if (!f) return;
+    files[d.dataset.field] = f;
+    let img = d.querySelector("img"); if (!img) { img = document.createElement("img"); d.appendChild(img); }
+    img.src = URL.createObjectURL(f);
+    d.querySelector("span").textContent = f.name;
+    document.getElementById("btn-regions").disabled = !["dahi","pipi_kiri","pipi_kanan"].every(k => files[k]);
+    document.getElementById("btn-face").disabled = !files.image;
+  };
+});
+
+async function send(url, form, key) {
+  const st = document.getElementById("st-" + key), er = document.getElementById("er-" + key);
+  st.textContent = "Menganalisis…"; er.textContent = "";
+  try {
+    const r = await fetch(url, {method: "POST", body: form});
+    const j = await r.json();
+    if (!r.ok) { er.textContent = j.error || "Terjadi kesalahan."; st.textContent = ""; return; }
+    st.textContent = "Selesai."; show(j);
+  } catch (e) {
+    er.textContent = location.protocol === "file:"
+      ? "Halaman ini dibuka sebagai file. Jalankan server (python app\\deiskin_app.py) lalu buka http://127.0.0.1:5000."
+      : "Server tidak dapat dihubungi. Pastikan python app\\deiskin_app.py masih berjalan.";
+    st.textContent = "";
+  }
+}
+
+document.getElementById("btn-regions").onclick = () => {
+  const f = new FormData(); ["dahi","pipi_kiri","pipi_kanan"].forEach(k => f.append(k, files[k]));
+  send("/api/regions", f, "regions");
+};
+document.getElementById("btn-sample").onclick = async () => {
+  for (const k of ["dahi","pipi_kiri","pipi_kanan"]) {
+    const b = await (await fetch(`/static/samples/${k}.jpg`)).blob();
+    files[k] = new File([b], `${k}.jpg`, {type: "image/jpeg"});
+    const d = document.querySelector(`.drop[data-field="${k}"]`);
+    let img = d.querySelector("img"); if (!img) { img = document.createElement("img"); d.appendChild(img); }
+    img.src = URL.createObjectURL(files[k]); d.querySelector("span").textContent = "contoh dataset";
+  }
+  document.getElementById("btn-regions").disabled = false;
+  document.getElementById("btn-regions").click();
+};
+document.getElementById("btn-face").onclick = () => {
+  const f = new FormData(); f.append("image", files.image); send("/api/face", f, "face");
+};
+
+let stream = null;
+document.getElementById("btn-cam-start").onclick = async () => {
+  try {
+    stream = await navigator.mediaDevices.getUserMedia({video: {width: {ideal: 1920}, height: {ideal: 1080}}});
+    document.getElementById("video").srcObject = stream;
+    document.getElementById("btn-cam").disabled = false;
+  } catch (e) { document.getElementById("er-cam").textContent = "Kamera tidak dapat diakses: " + e.message; }
+};
+document.getElementById("btn-cam").onclick = () => {
+  const v = document.getElementById("video"), c = document.getElementById("canvas");
+  c.width = v.videoWidth; c.height = v.videoHeight;
+  c.getContext("2d").drawImage(v, 0, 0);
+  c.toBlob(b => { const f = new FormData(); f.append("image", b, "kamera.jpg"); send("/api/face", f, "cam"); }, "image/jpeg", 0.95);
+};
+
+function show(j) {
+  document.getElementById("result").style.display = "block";
+  const lab = j.conclusion.label;
+  document.getElementById("v-label").textContent = lab;
+  document.getElementById("v-label").style.color = `var(--${lab})`;
+  document.getElementById("v-why").textContent = j.conclusion.reason;
+  document.getElementById("cards").innerHTML = j.regions.map(r => `
+    <div class="card">
+      <img src="${r.thumb}" alt="${r.name}">
+      <h3>${r.name}</h3>
+      <div class="pred" style="color:var(--${r.label})">${r.label} · ${(r.confidence*100).toFixed(0)}%</div>
+      ${CLASSES.map(c => `<div class="bar"><span class="n">${c}</span><span class="t"><span class="f" style="width:${(r.probs[c]*100).toFixed(1)}%;background:var(--${c})"></span></span><span class="v">${(r.probs[c]*100).toFixed(0)}%</span></div>`).join("")}
+    </div>`).join("");
+  const a = document.getElementById("annotated");
+  if (j.annotated) { a.src = j.annotated; a.style.display = "block"; } else { a.style.display = "none"; }
+  document.getElementById("result").scrollIntoView({behavior: "smooth"});
+}
+</script>
+</body>
+</html>

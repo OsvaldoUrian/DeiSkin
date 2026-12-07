@@ -1,0 +1,37 @@
+{
+  "n": 1158,
+  "uniform_border_share": 0.4898,
+  "rollout_border_mean": 0.5417,
+  "gradcam_border_mean": 0.4903,
+  "per_class": {
+    "Combination": {
+      "rollout_border": 0.5348,
+      "gradcam_border": 0.3743
+    },
+    "Dry": {
+      "rollout_border": 0.5444,
+      "gradcam_border": 0.6244
+    },
+    "Normal": {
+      "rollout_border": 0.5462,
+      "gradcam_border": 0.6116
+    },
+    "Oily": {
+      "rollout_border": 0.5458,
+      "gradcam_border": 0.4239
+    },
+    "Sensitive": {
+      "rollout_border": 0.5391,
+      "gradcam_border": 0.4793
+    }
+  },
+  "deletion": {
+    "accuracy_original": 0.9888,
+    "rollout_20": 0.9853,
+    "gradcam_20": 0.9465,
+    "random_20": 0.9879,
+    "rollout_50": 0.9689,
+    "gradcam_50": 0.8437,
+    "random_50": 0.9793
+  }
+}

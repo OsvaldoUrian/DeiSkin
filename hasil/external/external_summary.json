@@ -1,0 +1,127 @@
+{
+  "n_images": 422,
+  "class_counts": {
+    "Oily": 144,
+    "Normal": 122,
+    "Dry": 97,
+    "Combination": 59
+  },
+  "overlap": {
+    "n_external": 422,
+    "overlapping_with_internal": 0,
+    "external_duplicate_groups": 3,
+    "examples": []
+  },
+  "full_image": {
+    "accuracy_mean": 0.13317535545023698,
+    "accuracy_std": 0.03082391003129687,
+    "macro_f1_mean": 0.14926433998844651,
+    "macro_f1_std": 0.023561327989042716,
+    "pred_sensitive_mean": 0.49241706161137444,
+    "ensemble": {
+      "accuracy": 0.13270142180094788,
+      "macro_f1": 0.15497199622445457,
+      "macro_recall": 0.13756425395943317,
+      "pred_sensitive": 0.504739336492891,
+      "confusion": [
+        [
+          13,
+          1,
+          10,
+          1,
+          34
+        ],
+        [
+          24,
+          0,
+          16,
+          5,
+          52
+        ],
+        [
+          28,
+          0,
+          25,
+          9,
+          60
+        ],
+        [
+          31,
+          0,
+          28,
+          18,
+          67
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class_recall": {
+        "Combination": 0.22033898305084745,
+        "Dry": 0.0,
+        "Normal": 0.20491803278688525,
+        "Oily": 0.125
+      }
+    }
+  },
+  "center_crop_50": {
+    "accuracy_mean": 0.07630331753554503,
+    "accuracy_std": 0.027194459816009053,
+    "macro_f1_mean": 0.09416400452755092,
+    "macro_f1_std": 0.02525428085894279,
+    "pred_sensitive_mean": 0.6639810426540285,
+    "ensemble": {
+      "accuracy": 0.07345971563981042,
+      "macro_f1": 0.09786342916538687,
+      "macro_recall": 0.07342116895936793,
+      "pred_sensitive": 0.6919431279620853,
+      "confusion": [
+        [
+          7,
+          1,
+          1,
+          3,
+          47
+        ],
+        [
+          15,
+          1,
+          2,
+          6,
+          73
+        ],
+        [
+          21,
+          1,
+          4,
+          14,
+          82
+        ],
+        [
+          27,
+          1,
+          7,
+          19,
+          90
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "per_class_recall": {
+        "Combination": 0.11864406779661017,
+        "Dry": 0.010309278350515464,
+        "Normal": 0.03278688524590164,
+        "Oily": 0.13194444444444445
+      }
+    }
+  }
+}

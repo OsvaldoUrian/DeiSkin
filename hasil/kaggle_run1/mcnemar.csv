@@ -1,0 +1,4 @@
+model_a,model_b,b,c,p_value
+deit_linear,deit_conv,0,0,1.0
+deit_linear,cnn_mobilenetv2,38,8,9.24769992138863e-06
+deit_linear,deit_linear_harmonized,2,8,0.109375

@@ -1,0 +1,174 @@
+{
+  "config": "fig_only",
+  "fold": 1,
+  "n_train": 657,
+  "n_train_fig": 657,
+  "n_train_rf": 0,
+  "n_val": 68,
+  "n_test": 468,
+  "best_epoch": 38,
+  "train_minutes": 2.0,
+  "test": {
+    "figshare": {
+      "n": 182,
+      "accuracy": 1.0,
+      "macro_f1": 1.0,
+      "recall": {
+        "Combination": 1.0,
+        "Dry": 1.0,
+        "Normal": 1.0,
+        "Oily": 1.0
+      },
+      "confusion": [
+        [
+          50,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          24,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          54,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          54
+        ]
+      ]
+    },
+    "roboflow": {
+      "n": 286,
+      "accuracy": 0.25524475524475526,
+      "macro_f1": 0.2093181824074002,
+      "recall": {
+        "Combination": 0.725,
+        "Dry": 0.0,
+        "Normal": 0.12941176470588237,
+        "Oily": 0.34375
+      },
+      "confusion": [
+        [
+          29,
+          0,
+          7,
+          4
+        ],
+        [
+          40,
+          0,
+          8,
+          17
+        ],
+        [
+          53,
+          0,
+          11,
+          21
+        ],
+        [
+          40,
+          0,
+          23,
+          33
+        ]
+      ]
+    },
+    "all": {
+      "n": 468,
+      "accuracy": 0.5448717948717948,
+      "macro_f1": 0.5272008914080224,
+      "recall": {
+        "Combination": 0.8777777777777778,
+        "Dry": 0.2696629213483146,
+        "Normal": 0.4676258992805755,
+        "Oily": 0.58
+      },
+      "confusion": [
+        [
+          79,
+          0,
+          7,
+          4
+        ],
+        [
+          40,
+          24,
+          8,
+          17
+        ],
+        [
+          53,
+          0,
+          65,
+          21
+        ],
+        [
+          40,
+          0,
+          23,
+          87
+        ]
+      ]
+    }
+  },
+  "light_sweep": [
+    {
+      "factor": 0.7,
+      "source": "figshare",
+      "accuracy": 1.0,
+      "oily_rate": 0.2967032967032967
+    },
+    {
+      "factor": 0.7,
+      "source": "roboflow",
+      "accuracy": 0.2727272727272727,
+      "oily_rate": 0.22377622377622378
+    },
+    {
+      "factor": 1.0,
+      "source": "figshare",
+      "accuracy": 1.0,
+      "oily_rate": 0.2967032967032967
+    },
+    {
+      "factor": 1.0,
+      "source": "roboflow",
+      "accuracy": 0.25524475524475526,
+      "oily_rate": 0.26223776223776224
+    },
+    {
+      "factor": 1.3,
+      "source": "figshare",
+      "accuracy": 0.945054945054945,
+      "oily_rate": 0.25824175824175827
+    },
+    {
+      "factor": 1.3,
+      "source": "roboflow",
+      "accuracy": 0.23076923076923078,
+      "oily_rate": 0.2062937062937063
+    },
+    {
+      "factor": 1.6,
+      "source": "figshare",
+      "accuracy": 0.7912087912087912,
+      "oily_rate": 0.19230769230769232
+    },
+    {
+      "factor": 1.6,
+      "source": "roboflow",
+      "accuracy": 0.23776223776223776,
+      "oily_rate": 0.15384615384615385
+    }
+  ]
+}

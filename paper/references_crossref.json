@@ -1,0 +1,730 @@
+{
+ "10.1016/j.heliyon.2023.e21176": {
+  "authors": [
+   [
+    "Saiwaeo",
+    "Sirawit"
+   ],
+   [
+    "Arwatchananukul",
+    "Sujitra"
+   ],
+   [
+    "Mungmai",
+    "Lapatrada"
+   ],
+   [
+    "Preedalikit",
+    "Weeraya"
+   ],
+   [
+    "Aunsri",
+    "Nattapol"
+   ]
+  ],
+  "year": 2023,
+  "title": "Human skin type classification using image processing and deep learning approaches",
+  "journal": "Heliyon",
+  "volume": "9",
+  "issue": "11",
+  "pages": "e21176",
+  "type": "journal-article"
+ },
+ "10.3390/electronics14010049": {
+  "authors": [
+   [
+    "Ran",
+    "Jianghong"
+   ],
+   [
+    "Dong",
+    "Guolong"
+   ],
+   [
+    "Yi",
+    "Fan"
+   ],
+   [
+    "Li",
+    "Li"
+   ],
+   [
+    "Wu",
+    "Yue"
+   ]
+  ],
+  "year": 2024,
+  "title": "Automatic Measurement of Comprehensive Skin Types Based on Image Processing and Deep Learning",
+  "journal": "Electronics",
+  "volume": "14",
+  "issue": "1",
+  "pages": "49",
+  "type": "journal-article"
+ },
+ "10.54082/jiki.264": {
+  "authors": [
+   [
+    "Muttaqin",
+    "Naufal Hafizh"
+   ],
+   [
+    "Widodo",
+    "Agung Mulyo"
+   ]
+  ],
+  "year": 2025,
+  "title": "Evaluation of Transfer Learning-Based Convolutional Neural Networks (InceptionV3 and MobileNetV2) for Facial Skin-Type Classification",
+  "journal": "Jurnal Ilmu Komputer dan Informatika",
+  "volume": "5",
+  "issue": "1",
+  "pages": "11-32",
+  "type": "journal-article"
+ },
+ "10.3389/fdgth.2026.1812761": {
+  "authors": [
+   [
+    "Kiranmai",
+    "M. V. N. S. S."
+   ],
+   [
+    "Thanmayee Reddy",
+    "C."
+   ],
+   [
+    "Nikitha",
+    "Gaddam"
+   ],
+   [
+    "Venkattasubbu",
+    "Pattabiraman"
+   ],
+   [
+    "Ramasubramanian",
+    "Parvathi"
+   ]
+  ],
+  "year": 2026,
+  "title": "A hybrid deep learning and cellular automata framework with fractional derivatives for skin type and skin disease classification",
+  "journal": "Frontiers in Digital Health",
+  "volume": "8",
+  "issue": "",
+  "pages": "1812761",
+  "type": "journal-article"
+ },
+ "10.1038/s41598-026-61107-3": {
+  "authors": [
+   [
+    "Yao",
+    "Jizong"
+   ],
+   [
+    "Xie",
+    "Hang"
+   ],
+   [
+    "Wang",
+    "Xiaodi"
+   ],
+   [
+    "Wu",
+    "Liang"
+   ],
+   [
+    "Zeng",
+    "Danning"
+   ],
+   [
+    "Song",
+    "Jinyan"
+   ],
+   [
+    "Ma",
+    "Zitao"
+   ],
+   [
+    "Lu",
+    "Nan"
+   ],
+   [
+    "Zhou",
+    "Huanjun"
+   ],
+   [
+    "He",
+    "Guangwen"
+   ],
+   [
+    "Cao",
+    "Jian"
+   ],
+   [
+    "Dong",
+    "Jiying"
+   ]
+  ],
+  "year": 2026,
+  "title": "AI-driven Chinese male facial skin phenotype profiling and its lifestyle correlation",
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "pages": "31565",
+  "type": "journal-article"
+ },
+ "10.3390/app13020970": {
+  "authors": [
+   [
+    "Park",
+    "Seungman"
+   ],
+   [
+    "Chien",
+    "Anna L."
+   ],
+   [
+    "Lin",
+    "Beiyu"
+   ],
+   [
+    "Li",
+    "Keva"
+   ]
+  ],
+  "year": 2023,
+  "title": "FACES: A Deep-Learning-Based Parametric Model to Improve Rosacea Diagnoses",
+  "journal": "Applied Sciences",
+  "volume": "13",
+  "issue": "2",
+  "pages": "970",
+  "type": "journal-article"
+ },
+ "10.3390/cosmetics10010014": {
+  "authors": [
+   [
+    "Oliveira",
+    "Rita"
+   ],
+   [
+    "Ferreira",
+    "Joana"
+   ],
+   [
+    "Azevedo",
+    "Luís Filipe"
+   ],
+   [
+    "Almeida",
+    "Isabel F."
+   ]
+  ],
+  "year": 2023,
+  "title": "An Overview of Methods to Characterize Skin Type: Focus on Visual Rating Scales and Self-Report Instruments",
+  "journal": "Cosmetics",
+  "volume": "10",
+  "issue": "1",
+  "pages": "14",
+  "type": "journal-article"
+ },
+ "10.3390/bioengineering12040421": {
+  "authors": [
+   [
+    "Zhang",
+    "Xuejun"
+   ],
+   [
+    "Liu",
+    "Yehui"
+   ],
+   [
+    "Ouyang",
+    "Ganxin"
+   ],
+   [
+    "Chen",
+    "Wenkang"
+   ],
+   [
+    "Xu",
+    "Aobo"
+   ],
+   [
+    "Hara",
+    "Takeshi"
+   ],
+   [
+    "Zhou",
+    "Xiangrong"
+   ],
+   [
+    "Wu",
+    "Dongbo"
+   ]
+  ],
+  "year": 2025,
+  "title": "DermViT: Diagnosis-Guided Vision Transformer for Robust and Efficient Skin Lesion Classification",
+  "journal": "Bioengineering",
+  "volume": "12",
+  "issue": "4",
+  "pages": "421",
+  "type": "journal-article"
+ },
+ "10.1016/j.compbiolchem.2025.108713": {
+  "authors": [
+   [
+    "Aruk",
+    "Ibrahim"
+   ],
+   [
+    "Pacal",
+    "Ishak"
+   ],
+   [
+    "Toprak",
+    "Ahmet Nusret"
+   ]
+  ],
+  "year": 2026,
+  "title": "A comprehensive comparison of convolutional neural network and visual transformer models on skin cancer classification",
+  "journal": "Computational Biology and Chemistry",
+  "volume": "120",
+  "issue": "",
+  "pages": "108713",
+  "type": "journal-article"
+ },
+ "10.1038/s41598-025-18570-1": {
+  "authors": [
+   [
+    "Halawani",
+    "Hanan T."
+   ],
+   [
+    "Senan",
+    "Ebrahim Mohammed"
+   ],
+   [
+    "Asiri",
+    "Yousef"
+   ],
+   [
+    "Abunadi",
+    "Ibrahim"
+   ],
+   [
+    "Mashraqi",
+    "Aisha M."
+   ],
+   [
+    "Alshari",
+    "Eman A."
+   ]
+  ],
+  "year": 2025,
+  "title": "Enhanced early skin cancer detection through fusion of vision transformer and CNN features using hybrid attention of EViT-Dens169",
+  "journal": "Scientific Reports",
+  "volume": "15",
+  "issue": "1",
+  "pages": "34776",
+  "type": "journal-article"
+ },
+ "10.3390/bioengineering12030275": {
+  "authors": [
+   [
+    "Noor",
+    "Muhammad Nouman"
+   ],
+   [
+    "Haneef",
+    "Farah"
+   ],
+   [
+    "Ashraf",
+    "Imran"
+   ],
+   [
+    "Masud",
+    "Muhammad"
+   ]
+  ],
+  "year": 2025,
+  "title": "Enhanced Skin Disease Classification via Dataset Refinement and Attention-Based Vision Approach",
+  "journal": "Bioengineering",
+  "volume": "12",
+  "issue": "3",
+  "pages": "275",
+  "type": "journal-article"
+ },
+ "10.1038/s41598-025-29562-6": {
+  "authors": [
+   [
+    "Yodrabum",
+    "Nutcha"
+   ],
+   [
+    "Wongpraparut",
+    "Chanisada"
+   ],
+   [
+    "Titijaroonroj",
+    "Taravichet"
+   ],
+   [
+    "Chularojanamontri",
+    "Leena"
+   ],
+   [
+    "Bunyaratavej",
+    "Sumanas"
+   ],
+   [
+    "Silpa-archa",
+    "Narumol"
+   ],
+   [
+    "Chaiyabutr",
+    "Chayada"
+   ],
+   [
+    "Noraset",
+    "Thanapon"
+   ],
+   [
+    "Paringkarn",
+    "Teerapat"
+   ],
+   [
+    "Hutachoke",
+    "Thrit"
+   ],
+   [
+    "Watchirakaeyoon",
+    "Prameyuda"
+   ],
+   [
+    "Kobkurkul",
+    "Pantaree"
+   ],
+   [
+    "Apichonbancha",
+    "Sirin"
+   ],
+   [
+    "Chiowchanwisawakit",
+    "Praveena"
+   ]
+  ],
+  "year": 2025,
+  "title": "Comparative performance of deep learning models and non-dermatologists in diagnosing psoriasis, dermatophytosis, and eczema",
+  "journal": "Scientific Reports",
+  "volume": "16",
+  "issue": "1",
+  "pages": "245",
+  "type": "journal-article"
+ },
+ "10.3390/diagnostics15070929": {
+  "authors": [
+   [
+    "Sevinc",
+    "Aynur"
+   ],
+   [
+    "Ucan",
+    "Murat"
+   ],
+   [
+    "Kaya",
+    "Buket"
+   ]
+  ],
+  "year": 2025,
+  "title": "A Distillation Approach to Transformer-Based Medical Image Classification with Limited Data",
+  "journal": "Diagnostics",
+  "volume": "15",
+  "issue": "7",
+  "pages": "929",
+  "type": "journal-article"
+ },
+ "10.3390/diagnostics12010040": {
+  "authors": [
+   [
+    "Nauta",
+    "Meike"
+   ],
+   [
+    "Walsh",
+    "Ricky"
+   ],
+   [
+    "Dubowski",
+    "Adam"
+   ],
+   [
+    "Seifert",
+    "Christin"
+   ]
+  ],
+  "year": 2021,
+  "title": "Uncovering and Correcting Shortcut Learning in Machine Learning Models for Skin Cancer Diagnosis",
+  "journal": "Diagnostics",
+  "volume": "12",
+  "issue": "1",
+  "pages": "40",
+  "type": "journal-article"
+ },
+ "10.1007/978-3-031-25069-9_10": {
+  "authors": [
+   [
+    "Bissoto",
+    "Alceu"
+   ],
+   [
+    "Barata",
+    "Catarina"
+   ],
+   [
+    "Valle",
+    "Eduardo"
+   ],
+   [
+    "Avila",
+    "Sandra"
+   ]
+  ],
+  "year": 2023,
+  "title": "Artifact-Based Domain Generalization of Skin Lesion Models",
+  "journal": "Lecture Notes in Computer Science",
+  "volume": "",
+  "issue": "",
+  "pages": "133-149",
+  "type": "book-chapter"
+ },
+ "10.1016/j.media.2021.102305": {
+  "authors": [
+   [
+    "Cassidy",
+    "Bill"
+   ],
+   [
+    "Kendrick",
+    "Connah"
+   ],
+   [
+    "Brodzicki",
+    "Andrzej"
+   ],
+   [
+    "Jaworek-Korjakowska",
+    "Joanna"
+   ],
+   [
+    "Yap",
+    "Moi Hoon"
+   ]
+  ],
+  "year": 2022,
+  "title": "Analysis of the ISIC image datasets: Usage, benchmarks and recommendations",
+  "journal": "Medical Image Analysis",
+  "volume": "75",
+  "issue": "",
+  "pages": "102305",
+  "type": "journal-article"
+ },
+ "10.3390/app162311866": {
+  "authors": [
+   [
+    "Kesimal",
+    "Kadir"
+   ],
+   [
+    "Özcan",
+    "Hikmetcan"
+   ]
+  ],
+  "year": 2026,
+  "title": "Quantifying Performance Inflation from Same-Lesion Data Leakage in Skin Lesion Classification: A Paired Evaluation on ISIC 2019",
+  "journal": "Applied Sciences",
+  "volume": "16",
+  "issue": "23",
+  "pages": "11866",
+  "type": "journal-article"
+ },
+ "10.1038/s41597-022-01618-6": {
+  "authors": [
+   [
+    "Tampu",
+    "Iulian Emil"
+   ],
+   [
+    "Eklund",
+    "Anders"
+   ],
+   [
+    "Haj-Hosseini",
+    "Neda"
+   ]
+  ],
+  "year": 2022,
+  "title": "Inflation of test accuracy due to data leakage in deep learning-based classification of OCT images",
+  "journal": "Scientific Data",
+  "volume": "9",
+  "issue": "1",
+  "pages": "580",
+  "type": "journal-article"
+ },
+ "10.52202/079017-3602": {
+  "authors": [
+   [
+    "Jiménez-Sánchez",
+    "Amelia"
+   ],
+   [
+    "Avlona",
+    "Natalia-Rozalia"
+   ],
+   [
+    "Juodelyte",
+    "Dovile"
+   ],
+   [
+    "Sourget",
+    "Théo"
+   ],
+   [
+    "Vang-Larsen",
+    "Caroline"
+   ],
+   [
+    "Rogers",
+    "Anna"
+   ],
+   [
+    "Zajac",
+    "Hubert"
+   ],
+   [
+    "Cheplygina",
+    "Veronika"
+   ]
+  ],
+  "year": 2024,
+  "title": "Copycats: the many lives of a publicly available medical imaging dataset",
+  "journal": "Advances in Neural Information Processing Systems 37",
+  "volume": "",
+  "issue": "",
+  "pages": "113383-113404",
+  "type": "proceedings-article"
+ },
+ "10.1016/j.det.2008.03.007": {
+  "authors": [
+   [
+    "Baumann",
+    "Leslie"
+   ]
+  ],
+  "year": 2008,
+  "title": "Understanding and Treating Various Skin Types: The Baumann Skin Type Indicator",
+  "journal": "Dermatologic Clinics",
+  "volume": "26",
+  "issue": "3",
+  "pages": "359-373",
+  "type": "journal-article"
+ },
+ "10.1007/BF02295996": {
+  "authors": [
+   [
+    "McNemar",
+    "Quinn"
+   ]
+  ],
+  "year": 1947,
+  "title": "Note on the Sampling Error of the Difference Between Correlated Proportions or Percentages",
+  "journal": "Psychometrika",
+  "volume": "12",
+  "issue": "2",
+  "pages": "153-157",
+  "type": "journal-article"
+ },
+ "10.1109/ICCV.2017.74": {
+  "authors": [
+   [
+    "Selvaraju",
+    "Ramprasaath R."
+   ],
+   [
+    "Cogswell",
+    "Michael"
+   ],
+   [
+    "Das",
+    "Abhishek"
+   ],
+   [
+    "Vedantam",
+    "Ramakrishna"
+   ],
+   [
+    "Parikh",
+    "Devi"
+   ],
+   [
+    "Batra",
+    "Dhruv"
+   ]
+  ],
+  "year": 2017,
+  "title": "Grad-CAM: Visual Explanations from Deep Networks via Gradient-Based Localization",
+  "journal": "2017 IEEE International Conference on Computer Vision (ICCV)",
+  "volume": "",
+  "issue": "",
+  "pages": "618-626",
+  "type": "proceedings-article"
+ },
+ "10.18653/v1/2020.acl-main.385": {
+  "authors": [
+   [
+    "Abnar",
+    "Samira"
+   ],
+   [
+    "Zuidema",
+    "Willem"
+   ]
+  ],
+  "year": 2020,
+  "title": "Quantifying Attention Flow in Transformers",
+  "journal": "Proceedings of the 58th Annual Meeting of the Association for Computational Linguistics",
+  "volume": "",
+  "issue": "",
+  "pages": "4190-4197",
+  "type": "proceedings-article"
+ },
+ "10.1109/TNNLS.2016.2599820": {
+  "authors": [
+   [
+    "Samek",
+    "Wojciech"
+   ],
+   [
+    "Binder",
+    "Alexander"
+   ],
+   [
+    "Montavon",
+    "Gregoire"
+   ],
+   [
+    "Lapuschkin",
+    "Sebastian"
+   ],
+   [
+    "Muller",
+    "Klaus-Robert"
+   ]
+  ],
+  "year": 2017,
+  "title": "Evaluating the Visualization of What a Deep Neural Network Has Learned",
+  "journal": "IEEE Transactions on Neural Networks and Learning Systems",
+  "volume": "28",
+  "issue": "11",
+  "pages": "2660-2673",
+  "type": "journal-article"
+ }
+}

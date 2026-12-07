@@ -1,0 +1,87 @@
+{
+  "accuracy": 0.9742489270386266,
+  "macro_precision": 0.9774814814814814,
+  "macro_recall": 0.9774814814814814,
+  "macro_f1": 0.976923076923077,
+  "per_class": {
+    "Combination": {
+      "precision": 0.98,
+      "recall": 0.9074074074074074,
+      "f1": 0.9423076923076923,
+      "support": 54
+    },
+    "Dry": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 27
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 52
+    },
+    "Oily": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 50
+    },
+    "Sensitive": {
+      "precision": 0.9074074074074074,
+      "recall": 0.98,
+      "f1": 0.9423076923076923,
+      "support": 50
+    }
+  },
+  "confusion": [
+    [
+      49,
+      0,
+      0,
+      0,
+      5
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      52,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      50,
+      0
+    ],
+    [
+      1,
+      0,
+      0,
+      0,
+      49
+    ]
+  ],
+  "config": "cnn_mobilenetv2",
+  "run": "fold0",
+  "n_folds": 5,
+  "n_params": 2391045,
+  "best_epoch": 19,
+  "best_val_loss": 0.5623628333374694,
+  "epochs_run": 29,
+  "train_seconds": 101.44532465934753,
+  "n_train": 834,
+  "n_val": 91,
+  "n_test": 233,
+  "infer_ms_per_image": 5.729642559999775
+}

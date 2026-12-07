@@ -1,0 +1,15 @@
+{
+  "title": "DeiSkin: leakage-controlled skin type classification with DeiT-Tiny (code and results)",
+  "upload_type": "software",
+  "description": "Code, fold assignments and per-run results for the DeiSkin study: duplicate-aware stratified group 5-fold cross-validation of DeiT-Tiny, standard DeiT-Tiny and MobileNetV2 on a public five-class skin type dataset, Grad-CAM and attention-rollout explainability with a deletion test, an external test on the Roboflow Skin types2 dataset, a lighting-bias analysis, and mixed-source training (Figshare : Roboflow = 20 : 80). Images are not redistributed; see README for download links.",
+  "creators": [
+    {"name": "Kurniawan, Osvaldo Urian", "affiliation": "Universitas Multimedia Nusantara"},
+    {"name": "Lie, Nevan Anderton", "affiliation": "Universitas Multimedia Nusantara"},
+    {"name": "Dery, Aryaka Alif Septiano", "affiliation": "Universitas Multimedia Nusantara"},
+    {"name": "Chandra, Richard Stern", "affiliation": "Universitas Multimedia Nusantara"},
+    {"name": "Timothy, Farell", "affiliation": "Universitas Multimedia Nusantara"}
+  ],
+  "license": "MIT",
+  "keywords": ["skin type classification", "vision transformer", "DeiT", "data leakage", "explainable AI", "external validation"],
+  "access_right": "open"
+}

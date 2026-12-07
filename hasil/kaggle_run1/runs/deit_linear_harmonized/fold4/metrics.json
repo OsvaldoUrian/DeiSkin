@@ -1,0 +1,87 @@
+{
+  "accuracy": 0.9957081545064378,
+  "macro_precision": 0.996078431372549,
+  "macro_recall": 0.9959183673469388,
+  "macro_f1": 0.9959579463100949,
+  "per_class": {
+    "Combination": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 52
+    },
+    "Dry": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 27
+    },
+    "Normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 55
+    },
+    "Oily": {
+      "precision": 1.0,
+      "recall": 0.9795918367346939,
+      "f1": 0.9896907216494846,
+      "support": 49
+    },
+    "Sensitive": {
+      "precision": 0.9803921568627451,
+      "recall": 1.0,
+      "f1": 0.9900990099009901,
+      "support": 50
+    }
+  },
+  "confusion": [
+    [
+      52,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      27,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      55,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      48,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      50
+    ]
+  ],
+  "config": "deit_linear_harmonized",
+  "run": "fold4",
+  "n_folds": 5,
+  "n_params": 5550149,
+  "best_epoch": 34,
+  "best_val_loss": 0.39449546129807184,
+  "epochs_run": 40,
+  "train_seconds": 106.88764882087708,
+  "n_train": 833,
+  "n_val": 92,
+  "n_test": 233,
+  "infer_ms_per_image": 5.429171240002688
+}

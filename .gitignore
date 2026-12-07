@@ -1,0 +1,35 @@
+# Lingkungan & cache
+.venv/
+__pycache__/
+.pytest_cache/
+*.tmp
+
+# Data: tidak diunggah ulang (lisensi milik penerbit dataset). Unduh dari Figshare / Roboflow (lihat README).
+data/
+
+# Checkpoint model (besar): dilampirkan ke GitHub Release, bukan ke repo
+*.pth
+hasil/kaggle_run1/hasil.zip
+
+# Dokumen kerja internal
+referensi/
+.superpowers/
+.claude/
+paper/*.docx
+paper/submission_peerj/
+
+# Gambar yang tidak boleh/tidak perlu dipublikasikan (wajah orang, gambar berwatermark DermNet)
+paper/figures/Figure 6.png
+paper/figures/app_*.jpg
+hasil/region_demo/
+app/static/samples/
+notebooks/FaceTypeClassificationViT.ipynb
+
+# Arsip ganda, log lokal, dokumen kerja
+hasil/mix_kaggle/
+*.log
+docs/superpowers/
+paper/naskah_presentasi_konsultasi.*
+
+# Data kontak pribadi untuk naskah (tidak dipublikasikan)
+paper/contact_email.txt

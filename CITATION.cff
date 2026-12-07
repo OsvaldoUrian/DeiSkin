@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "DeiSkin: leakage-controlled skin type classification with DeiT-Tiny (code and results)"
+type: software
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Kurniawan
+    given-names: Osvaldo Urian
+    affiliation: Universitas Multimedia Nusantara
+  - family-names: Lie
+    given-names: Nevan Anderton
+    affiliation: Universitas Multimedia Nusantara
+  - family-names: Dery
+    given-names: Aryaka Alif Septiano
+    affiliation: Universitas Multimedia Nusantara
+  - family-names: Chandra
+    given-names: Richard Stern
+    affiliation: Universitas Multimedia Nusantara
+  - family-names: Timothy
+    given-names: Farell
+    affiliation: Universitas Multimedia Nusantara
+keywords:
+  - skin type classification
+  - vision transformer
+  - DeiT
+  - data leakage
+  - explainable AI
+  - external validation

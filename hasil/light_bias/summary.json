@@ -1,0 +1,42 @@
+{
+  "factors": [
+    0.5,
+    0.7,
+    0.85,
+    1.0,
+    1.15,
+    1.3,
+    1.5,
+    1.8
+  ],
+  "luminance": {
+    "mean": {
+      "Combination": 136.26,
+      "Dry": 170.59,
+      "Normal": 160.93,
+      "Oily": 169.04,
+      "Sensitive": 133.18
+    },
+    "std": {
+      "Combination": 20.35,
+      "Dry": 13.26,
+      "Normal": 26.5,
+      "Oily": 21.92,
+      "Sensitive": 17.43
+    },
+    "median": {
+      "Combination": 137.14,
+      "Dry": 174.89,
+      "Normal": 159.97,
+      "Oily": 166.9,
+      "Sensitive": 130.65
+    },
+    "count": {
+      "Combination": 269,
+      "Dry": 132,
+      "Normal": 266,
+      "Oily": 240,
+      "Sensitive": 251
+    }
+  }
+}
