@@ -495,7 +495,7 @@ s = new_slide("Draft manuscript dan jurnal tujuan", "4 · MANUSCRIPT", True, not
     "Naskah kami tujukan ke PeerJ Computer Science, jenis artikel AI Application. PeerJ menilai ketepatan metode, "
     "bukan besar kecilnya akurasi, sehingga cocok untuk temuan kami. Naskah sudah lengkap dengan 10 tabel dan 9 "
     "figure yang dipisah sesuai panduan PeerJ, mensitasi lima paper penulis UMN, dan kodenya sudah publik di "
-    "GitHub dengan DOI Zenodo. Yang tersisa adalah Figure 1 dan beberapa data administrasi."))
+    "GitHub dengan DOI Zenodo. Penulisnya kami berlima bersama dosen pembimbing, Bapak David Agustriawan."))
 box(s, 0.6, 1.55, 5.4, 5.05, DARK)
 text(s, 0.95, 1.75, 4.8, 0.4, "JURNAL TUJUAN", size=12, bold=True, color=SOFT)
 text(s, 0.95, 2.15, 4.8, 1.0, "PeerJ Computer Science", size=28, bold=True, font=HEAD, color=WHITE)
@@ -513,8 +513,8 @@ for i, (h, d) in enumerate(done):
     text(s, 7.15, y, 5.55, 0.45, h, size=16, bold=True)
     text(s, 7.15, y + 0.42, 5.55, 0.5, d, size=13, color=MUTED)
 box(s, 6.4, 5.7, 6.3, 0.9, TINT2)
-text(s, 6.65, 5.7, 5.9, 0.9, [[("Sisa: ", {"bold": True, "color": TERRA}),
-                               ("Figure 1, data dataset Figshare, dan data penulis korespondensi", {})]],
+text(s, 6.65, 5.7, 5.9, 0.9, [[("Penulis: ", {"bold": True, "color": TERRA}),
+                               ("5 anggota kelompok + David Agustriawan, Ph.D. (pembimbing)", {})]],
      size=14, anchor=MSO_ANCHOR.MIDDLE)
 
 # ============================================================================= 14. Kesimpulan

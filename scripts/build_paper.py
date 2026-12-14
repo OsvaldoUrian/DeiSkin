@@ -105,9 +105,9 @@ TABLES = []  # (caption, header, rows, note); PeerJ: one file per table ('Table 
 # Figure title (bold) + short self-contained legend, as required by the PeerJ author instructions.
 FIGURE_LEGENDS = [
     "**Figure 1. Example images from each class of the curated dataset.** One close-up skin image per class "
-    "(Combination, Dry, Normal, Oily, Sensitive), shown at the original resolution. The images are skin "
-    "patches rather than whole faces. [[PENDING: select images with redistribution rights — watermarked "
-    "library images need permission or must be replaced]]",
+    "(A–E: Combination, Dry, Normal, Oily, Sensitive), resized to the same display size; the original size is "
+    "given below each image. The images are skin patches rather than whole faces, and Normal images are "
+    "smaller than those of the other classes (Table 1).",
     "**Figure 2. Study pipeline.** The study consists of 12 stages in four phases. Data (green): acquisition, "
     "duplicate and shortcut audit, leakage-free splitting and pre-processing. Model and training (red): four "
     "configurations, two-stage training and checkpoint selection on validation loss. Evaluation (purple): "
@@ -127,7 +127,7 @@ FIGURE_LEGENDS = [
     "one Sensitive image misclassified as Combination. Rows: input image, attention rollout and Grad-CAM; "
     "warmer colours mark patches with higher relevance for the predicted class. Grad-CAM focuses on "
     "inflamed lesions for Combination and Sensitive, whereas rollout highlights the image corners. "
-    "[[VERIFY: images with library watermarks need permission or replacement before publication]]",
+    "Some images carry the watermark of the DermNet image library, as distributed in the public dataset.",
     "**Figure 7. Confusion matrix of the external test.** Predictions of the five-fold ensemble of DeiSkin "
     "on 422 facial photographs of the Roboflow Skin types2 dataset (full images, no retraining). Rows: true "
     "class (the external data have no Sensitive class); columns: predicted class; numbers are image counts. "
@@ -194,17 +194,16 @@ t = doc.add_paragraph()
 t.add_run(TITLE).bold = True
 t.runs[0].font.size = Pt(16)
 P("Osvaldo Urian Kurniawan¹, Nevan Anderton Lie¹, Aryaka Alif Septiano Dery¹, Richard Stern Chandra¹, "
-  "Farell Timothy¹ [[VERIFY: add supervising lecturer as co-author if required]]")
+  "Farell Timothy¹, David Agustriawan¹")
 P("¹ Department of Informatics, Faculty of Engineering and Informatics, Universitas Multimedia Nusantara, "
   "Tangerang, Banten, Indonesia")
 P("Corresponding Author:")
 P("Osvaldo Urian Kurniawan¹")
-P("Jl. Scientia Boulevard, Gading Serpong, Tangerang, Banten, 15810, Indonesia "
-  "[[VERIFY: postal address]]")
+P("Jl. Scientia Boulevard, Gading Serpong, Tangerang, Banten, 15810, Indonesia")
 # Email korespondensi disimpan di file lokal (tidak ikut repo publik): paper/contact_email.txt
 _email_file = os.path.join(ROOT, "paper", "contact_email.txt")
 _email = open(_email_file, encoding="utf-8").read().strip() if os.path.exists(_email_file) else "[[EMAIL]]"
-P(f"Email address: {_email} [[VERIFY: preferred e-mail, e.g. student address]]")
+P(f"Email address: {_email}")
 PAGEBREAK()
 
 # =====================================================================
@@ -328,14 +327,16 @@ BUL([
 # =====================================================================
 H("Materials & Methods")
 H("Dataset", 2)
-P("We used the *Skin Type Identification* dataset published on Figshare (Figshare, 2025) "
-  "[[VERIFY: dataset authors, licence and DOI from the Figshare record 29634428]]. The raw archive contained "
+P("We used the *Skin Type Identification* dataset published on Figshare (Solanga Arachchi, 2025; "
+  "DOI: 10.6084/m9.figshare.29634428.v1). The record specifies no licence and states that the data are "
+  "intended for academic and research purposes only. The raw archive contained "
   "identical images and augmented variants spread across its training, validation and test folders. Before "
   "this study the archive was curated by removing duplicates that crossed partitions, giving 1,158 JPEG images "
   "in five classes with an original split of 1,008 training, 71 validation and 79 test images (Table 1). "
   "Fourteen additional dry-skin images that were collected from a web search during the study were not used, "
   "because their licence and labels could not be verified. The images are close-up photographs of skin "
-  "patches rather than whole faces.")
+  "patches rather than whole faces (Fig. 1). Figure 2 summarises the 12 stages of the study, from data "
+  "acquisition to reporting.")
 TABLE("**Table 1. Composition of the curated dataset.** Counts per class in the original split, number of "
       "unique duplicate groups, and file properties.",
       ["Class", "Train", "Valid", "Test", "Total", "Unique groups", "Resolution (px)", "JPEG quality"],
@@ -532,7 +533,7 @@ H("Code and data availability", 2)
 P("The code (data audit, fold construction, models, training, evaluation and the notebook used for all "
   "experiments), the fold assignments (folds.csv, folds_mix.csv) and all per-run outputs are available on "
   "GitHub (https://github.com/OsvaldoUrian/DeiSkin) and archived on Zenodo (Kurniawan et al., 2026; "
-  "DOI: 10.5281/zenodo.24940154). The original images are available from Figshare (Figshare, 2025) and Roboflow "
+  "DOI: 10.5281/zenodo.24940154). The original images are available from Figshare (Solanga Arachchi, 2025) and Roboflow "
   "Universe (Skin types2, CC BY 4.0) and are not redistributed.")
 
 # =====================================================================
@@ -547,12 +548,13 @@ H("Cross-validated performance", 2)
 P("DeiT-Tiny with the linear patch embedding reached a mean accuracy of 98.88% ± 0.39% and a macro-F1 of "
   "0.989 ± 0.004 over the five test folds (per-fold macro-F1 0.983–0.992; Table 4). MobileNetV2 was less "
   "accurate (96.29% ± 0.85%; macro-F1 0.965 ± 0.009). Pooled over all folds, DeiT-Tiny misclassified 13 of "
-  "the 1,158 images and MobileNetV2 43. Trained once on the original split, DeiT-Tiny reached 96.20% accuracy "
+  "the 1,158 images and MobileNetV2 43 (Fig. 3). Trained once on the original split, DeiT-Tiny reached 96.20% accuracy "
   "and a macro-F1 of 0.971 on the 79 original test images (three errors), below the "
   "cross-validated range of 98.28%–99.16%. The selected checkpoints came from epoch 34.2 on average for DeiT-Tiny (range 21–40) "
   "and 22.6 for MobileNetV2 (range 15–30); in three of the 20 cross-validation runs (DeiT models only) the "
-  "lowest validation loss occurred in the last allowed epoch. Inference took 5.3 ms per image for DeiT-Tiny "
-  "and 6.1 ms for MobileNetV2 on the T4 GPU at batch size 1, despite MobileNetV2 having fewer parameters.")
+  "lowest validation loss occurred in the last allowed epoch (learning curves in Fig. 4). Inference took 5.3 ms per image for DeiT-Tiny "
+  "and 6.1 ms for MobileNetV2 on the T4 GPU at batch size 1, despite MobileNetV2 having fewer parameters. "
+  "Figure 5 compares the macro-F1 of the four configurations.")
 TABLE("**Table 4. Five-fold cross-validation results** (mean ± SD over folds; original split: single run).",
       ["Configuration", "Accuracy (%)", "Macro precision", "Macro recall", "Macro-F1", "Parameters",
        "Inference (ms/image)"],
@@ -802,8 +804,11 @@ P("We chose DeiT-Tiny for DeiSkin because it combines global self-attention with
   "on them, and repeat the external evaluation.")
 
 H("Acknowledgements")
-P("We thank the publishers of the Skin Type Identification (Figshare) and Skin types2 (Roboflow Universe, "
-  "CC BY 4.0) datasets. [[VERIFY: further acknowledgements; do not list funders here]]")
+P("We thank the Department of Informatics, Faculty of Engineering and Informatics, Universitas Multimedia "
+  "Nusantara, for supporting this work as part of the Deep Learning course. We thank Sanjana Solanga Arachchi "
+  "for publishing the Skin Type Identification dataset on Figshare and the contributors of the Skin types2 "
+  "dataset (Roboflow Universe, CC BY 4.0) for making their images available. GPU time was provided free of "
+  "charge by Kaggle.")
 
 # =====================================================================
 # REFERENCES (PeerJ style; standardised at production)
@@ -845,9 +850,8 @@ entries = [
     "Dosovitskiy A, Beyer L, Kolesnikov A, Weissenborn D, Zhai X, Unterthiner T, Dehghani M, Minderer M, "
     "Heigold G, Gelly S, Uszkoreit J, Houlsby N. 2021. An image is worth 16x16 words: transformers for image "
     "recognition at scale. In: *International Conference on Learning Representations (ICLR)*.",
-    "Figshare. 2025. Skin Type Identification [dataset]. Available at "
-    "https://figshare.com/articles/dataset/Skin_Type_Identification/29634428 "
-    "[[VERIFY: authors, DOI, access date]].",
+    "Solanga Arachchi S. 2025. Skin Type Identification [dataset]. *figshare* DOI: "
+    "10.6084/m9.figshare.29634428.v1 (accessed 1 December 2026).",
     "Geirhos R, Jacobsen J-H, Michaelis C, Zemel R, Brendel W, Bethge M, Wichmann FA. 2020. Shortcut learning "
     "in deep neural networks. *Nature Machine Intelligence* 2:665–673 DOI: 10.1038/s42256-020-00257-z.",
     ref_doi("10.1038/s41598-025-18570-1"),
@@ -880,7 +884,7 @@ entries = [
     "transformers & distillation through attention. In: *Proceedings of the 38th International Conference on "
     "Machine Learning, PMLR 139*, 10347–10357.",
     "Wightman R. 2019. PyTorch Image Models. Available at https://github.com/huggingface/pytorch-image-models "
-    "[[VERIFY: access date]].",
+    "(accessed 1 December 2026).",
     ref_doi("10.1038/s41598-026-61107-3"),
     # Universitas Multimedia Nusantara (UMN) authors
     "Jonathan J, Widjaja M, Suryadibrata A. 2024. Comparison of fine-tuned CNN architectures for COVID-19 "
