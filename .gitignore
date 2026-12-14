@@ -39,3 +39,8 @@ submit/
 
 # Slide presentasi (berisi foto wajah)
 paper/presentasi/
+
+# Folder kerja notebook 05 (data + checkpoint salinan)
+notebooks/_run05/
+# Contoh citra dataset Figshare (tanpa lisensi redistribusi)
+paper/figures/Figure 1.png
