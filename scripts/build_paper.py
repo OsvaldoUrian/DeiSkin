@@ -930,9 +930,15 @@ for e in sorted(entries, key=lambda s: s.lower()):
 # FIGURE LEGENDS (figures are uploaded as separate files for a Word submission)
 # =====================================================================
 H("Figure legends")
-P("Figures are uploaded as separate files named 'Figure N.png' (300 dpi); each legend below is "
+P("Each figure is shown above its legend; for submission the figures are uploaded as separate files named "
+  "'Figure N.png' (300 dpi)." if CLASS_VERSION else
+  "Figures are uploaded as separate files named 'Figure N.png' (300 dpi); each legend below is "
   "self-contained.")
-for fig in FIGURE_LEGENDS:
+for i, fig in enumerate(FIGURE_LEGENDS, 1):
+    img = os.path.join(ROOT, "paper", "figures", f"Figure {i}.png")
+    if CLASS_VERSION and os.path.exists(img):  # versi baca untuk kelas: gambar ditampilkan di atas legend
+        doc.add_picture(img, width=Inches(6.5))
+        doc.paragraphs[-1].paragraph_format.keep_with_next = True
     P(fig)
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
